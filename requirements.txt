@@ -1,0 +1,13 @@
+# Azure AI Agent Framework and dependencies
+azure-identity>=1.15.0
+azure-ai-projects>=1.0.0
+azure-core>=1.29.0
+
+# Agent Framework
+agent_framework
+
+# Async HTTP client for MCP
+aiohttp>=3.9.0
+
+# Optional: For better logging and debugging
+python-dotenv>=1.0.0
